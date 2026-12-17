@@ -19,7 +19,7 @@
 #include <list>
 #include <map>
 #include <set>
-
+#include <fstream>
 #include "bfd_support.h"
 #include "locate_images.h"
 #include "utility.h"
